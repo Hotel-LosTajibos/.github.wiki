@@ -72,6 +72,19 @@ Facilitar la reserva de mesas en los diferentes restaurantes del Hotel Los Tajib
 
 ---
 
+### El precio total seria de:
+
+ **Descripcion**           |**Tiempo**    |**Precio** 
+---------------------------|--------------|--------------
+ Desarrollo de la solucion | 2 meses      |  40000 Bs.  
+ 
+
+estado|Etapa|fecha pagar|fecha pago |monto   
+-----|------|-----------|-----------|--------
+  ❌ | Inicio de operaciones     |01/01/2025  |           | $us.20000 
+  ❌ | Muestra de flujo de ventanas     |01/02/2025  |           | $us.10000
+  ❌ | Puesta en produccion   |01/03/2025  |           | $us.1000
+
 ## **Conclusión**  
 La app de reservas del Hotel Los Tajibos transforma la experiencia gastronómica de los clientes, ofreciendo comodidad y exclusividad. Es más que una herramienta de reservas; es un canal directo para fortalecer la relación entre el cliente y el hotel, garantizando momentos inolvidables.  
 
