@@ -1,5 +1,7 @@
 # Los tajibos App
 
+![Group 1](https://github.com/user-attachments/assets/b74e0a2e-192b-4671-b1f6-a7fe930a3377)
+
 
 
 
