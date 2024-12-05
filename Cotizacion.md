@@ -2,6 +2,7 @@
 
 
 # **App de Reservas - Hotel Los Tajibos** 🏨🍽️  
+![ScreenRecording2024-12-05at02 35 54-ezgif com-resize](https://github.com/user-attachments/assets/fb472836-e733-45de-a077-e3e88c603f1e)
 
 ## **Introducción**  
 La aplicación de reservas del Hotel Los Tajibos es una solución digital diseñada para ofrecer una experiencia cómoda, rápida y eficiente a los clientes que desean disfrutar de los restaurantes exclusivos del hotel.  
