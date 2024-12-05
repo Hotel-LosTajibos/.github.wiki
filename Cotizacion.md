@@ -59,9 +59,9 @@ Facilitar la reserva de mesas en los diferentes restaurantes del Hotel Los Tajib
 - **Colores y Branding**: Alineado con la identidad del Hotel Los Tajibos.  
 
 ### **Tecnologías**  
-- **Frontend**: React Native para una experiencia multiplataforma (iOS y Android).  
-- **Backend**: Node.js con base de datos en Firebase para escalabilidad.  
-- **Integraciones**: Sistema de notificaciones push y pasarela de pago.  
+- **Frontend**: React Native (solo web). 
+- **Backend**: Java con base de datos en Postgrest.  
+- **Integraciones**: Sistema de notificaciones email y whatsapp.  
 
 ---
 
