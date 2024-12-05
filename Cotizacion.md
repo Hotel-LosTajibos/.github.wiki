@@ -1,5 +1,15 @@
 
 ![ScreenRecording2024-12-05at02 35 54-ezgif com-resize](https://github.com/user-attachments/assets/fb472836-e733-45de-a077-e3e88c603f1e)
+### UI
+![Screenshot 2024-12-05 at 02 47 07](https://github.com/user-attachments/assets/700389f4-86c6-4a59-ae46-b08c8ff7c18b)
+![Screenshot 2024-12-05 at 02 47 10](https://github.com/user-attachments/assets/c7db69e9-1f11-4b19-b634-988f96cc4a0f)
+![Screenshot 2024-12-05 at 02 47 14](https://github.com/user-attachments/assets/3a4443be-0ac3-43f1-9742-caee4a37b0f8)
+![Screenshot 2024-12-05 at 02 47 18](https://github.com/user-attachments/assets/c9a1c139-3146-48fb-a2b5-7a33915758e9)
+![Screenshot 2024-12-05 at 02 47 21](https://github.com/user-attachments/assets/aaaf788c-289a-4779-8e4d-6304243320e6)
+![Screenshot 2024-12-05 at 02 47 00](https://github.com/user-attachments/assets/97f636c3-d651-4b22-812a-a2ebf04d660f)
+
+
+
 
 ## **Introducción**  
 La aplicación de reservas del Hotel Los Tajibos es una solución digital diseñada para ofrecer una experiencia cómoda, rápida y eficiente a los clientes que desean disfrutar de los restaurantes exclusivos del hotel.  
