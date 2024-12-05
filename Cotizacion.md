@@ -26,7 +26,7 @@ Facilitar la reserva de mesas en los diferentes restaurantes del Hotel Los Tajib
 - Perfil del cliente: Historial de reservas, preferencias y recomendaciones personalizadas.  
 
 ### ✅ **Reserva y Confirmaciones**  
-- Opciones de pago: Confirmación de reserva con pago parcial o completo.  
+- NOtificaciones de reserva pendiente, procesando o aprobada.  
 - Notificaciones: Recordatorios de reservas vía email o notificaciones push.  
 
 ### 📊 **Gestión Interna**  
