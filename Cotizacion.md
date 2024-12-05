@@ -15,7 +15,7 @@ Facilitar la reserva de mesas en los diferentes restaurantes del Hotel Los Tajib
 
 ### 📅 **Reserva de Mesas**  
 - Selección de restaurante: El cliente puede elegir entre los restaurantes disponibles en el hotel.  
-- Elección de fecha y hora: Sistema dinámico que muestra la disponibilidad en tiempo real.  
+- Elección de fecha y turno: Sistema dinámico que muestra la disponibilidad de turnos en tiempo real.  
 - Personalización: Permite especificar requerimientos especiales (cumpleaños, alergias, etc.).  
 
 ### 🖼️ **Visualización de Espacios**  
