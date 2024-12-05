@@ -82,16 +82,6 @@ La app de reservas del Hotel Los Tajibos transforma la experiencia gastronómica
 **¡Bienvenidos a una nueva era de experiencias gastronómicas en Los Tajibos!**
 
 
-
-
-
-Si quieres ver el diseno de la web puedes ver aqui.
-
-
-[Link a nuestro Figma](https://www.figma.com/design/ffhyCRVGW5JVTMKNgEqRmP/Hotel---Los-Tajibos?node-id=1-9&node-type=frame&t=imnhQvoq8vz18GOg-0)
-
-![Group 1](https://github.com/user-attachments/assets/b74e0a2e-192b-4671-b1f6-a7fe930a3377)
-
 ### UI
 ![Screenshot 2024-12-05 at 02 47 07](https://github.com/user-attachments/assets/700389f4-86c6-4a59-ae46-b08c8ff7c18b)
 ![Screenshot 2024-12-05 at 02 47 10](https://github.com/user-attachments/assets/c7db69e9-1f11-4b19-b634-988f96cc4a0f)
@@ -100,3 +90,10 @@ Si quieres ver el diseno de la web puedes ver aqui.
 ![Screenshot 2024-12-05 at 02 47 21](https://github.com/user-attachments/assets/aaaf788c-289a-4779-8e4d-6304243320e6)
 ![Screenshot 2024-12-05 at 02 47 00](https://github.com/user-attachments/assets/97f636c3-d651-4b22-812a-a2ebf04d660f)
 
+
+Si quieres ver el diseno de la web puedes ver aqui.
+
+
+[Link a nuestro Figma](https://www.figma.com/design/ffhyCRVGW5JVTMKNgEqRmP/Hotel---Los-Tajibos?node-id=1-9&node-type=frame&t=imnhQvoq8vz18GOg-0)
+
+![Group 1](https://github.com/user-attachments/assets/b74e0a2e-192b-4671-b1f6-a7fe930a3377)
